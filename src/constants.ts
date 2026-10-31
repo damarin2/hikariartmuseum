@@ -9,10 +9,10 @@ export const EXHIBITION_SCHEDULE: ExhibitionEvent[] = [
     type: 'info'
   },
   {
-  start: new Date(2026, 9, 1),   // 2026年9月1日
-  end: new Date(2026, 9, 31),   // 2026年12月31日
+  start: new Date(2026, 10, 1),   // 2026年9月1日
+  end: new Date(2026, 10, 30),   // 2026年12月31日
   category: 'quiz',
-  message: '❓ 10月は「クイズ展」を開催中！あそんでみてね！',
+  message: '🧠 スペシャル「神経衰弱」を追加しました。ぜひ、あそんでみてね！',
   type: 'special'
 },
   {
@@ -78,6 +78,6 @@ export const SPECIAL_LINKS = [
     label: '❓ クイズ展',
     color: '#ffe066',
     start: new Date(2026, 9, 1),
-    end: new Date(2026, 9, 31)
+    end: new Date(2026, 9, 1)
   }
 ];

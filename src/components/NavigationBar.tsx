@@ -20,6 +20,7 @@ export default function NavigationBar({ categories }: NavigationBarProps) {
       <div className={`navbar-links ${isOpen ? 'open' : ''}`}>
         <Link to="/" onClick={closeMenu}>🏠 ホーム</Link>
         <Link to="/scratch" onClick={closeMenu}>✨ スクラッチ</Link>
+        <Link to="/memory" onClick={closeMenu}>🧠 神経衰弱</Link>
         {categories.map(cat => (
           <Link key={cat} to={`/room/${cat}`} onClick={closeMenu}>🖼️ {cat}展</Link>
         ))}

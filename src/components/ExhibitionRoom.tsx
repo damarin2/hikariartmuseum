@@ -53,6 +53,15 @@ export default function ExhibitionRoom({ publicArtworks, categories }: Exhibitio
           最新の作品
         </Link>
 
+        {/* 🧠 ここに神経衰弱ボタンを追加 */}
+        <Link 
+          to="/memory"
+          className="btn-special"
+          style={{ textDecoration: 'none', backgroundColor: '#ffd966' }}
+        >
+          🧠 神経衰弱
+        </Link>
+
         {activeSpecialLinks.map((link: SpecialLink) => (
           <Link 
             key={link.path}
@@ -83,13 +92,6 @@ export default function ExhibitionRoom({ publicArtworks, categories }: Exhibitio
       </nav>
 
       <main className="museum-main">
-        {/*
-        {activeEvent && (
-          <div className={`special-banner ${activeEvent.type}`}>
-            {activeEvent.message}
-          </div>
-        )}
-       */}
 
         {activeCategory && (
           <div className="section-title">
@@ -98,23 +100,14 @@ export default function ExhibitionRoom({ publicArtworks, categories }: Exhibitio
         )}
 
         <div className={activeCategory === null ? 'spotlight-grid' : 'gallery-grid'}>
-          {/* 🌟 2. ここが額縁の魔法をかける部分です！ */}
           {displayArtworks.map((art: any) => {
-            
-            // 美術館の全作品（publicArtworks）が1つ以上あり、
-            // かつ、今描画しようとしている絵のIDが、全作品の0番目（一番新しい絵）のIDと同じなら true になる
             const isAbsoluteLatest = publicArtworks.length > 0 && art.id === publicArtworks[0].id;
-            
-            // 最新作ならキャンディ、それ以外はクラシックにする
             const frameTheme = isAbsoluteLatest ? 'candy' : 'classic';
 
             return (
-              // ArtCard を PictureFrame で包み込みます。
-              // ループの一番外側の箱になるので、key={art.id} は PictureFrame の方に移動させます。
               <PictureFrame key={art.id} theme={frameTheme}>
                 <ArtCard art={art} hideExplanation={activeCategory === 'quiz'} />
               </PictureFrame>
-
             );
           })}
         </div>

@@ -8,6 +8,7 @@ import GhostExhibition from './components/GhostExhibition';
 import type { Artwork } from './types';
 import { EXHIBITION_SCHEDULE, PERMANENT_CATEGORIES } from './constants';
 import SpecialQuizExhibition from "./components/SpecialQuizExhibition";
+import MemoryGameExhibition from "./components/MemoryGameExhibition";
 import './App.css';
 
 export default function App() {
@@ -96,8 +97,12 @@ export default function App() {
           <Route 
           path="/quiz" element={<SpecialQuizExhibition />} 
           />
+        
+        <Route 
+          path="/memory" element={<MemoryGameExhibition />} 
+          />
+        
         </Routes>
-
         <footer className="museum-footer">
           <div className="footer-bottom">
             <p>© 2026 ひかりARTMUSEUM</p>
