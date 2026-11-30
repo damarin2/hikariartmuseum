@@ -679,3 +679,12 @@ body {
   border: none;
   cursor: pointer;
 }
+
+/* 🎄 12月25日限定：クリスマス特別額縁（ゴールド枠＋赤ライン） */
+.christmas-mode .artwork-frame { /* ← ご自身の額縁のクラス名に合わせてください */
+  border: 12px solid #d4af37 !important;
+  outline: 3px solid #b91c1c;
+  outline-offset: -8px;
+  background-color: #fffbeb !important;
+  box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.3), 0 12px 28px rgba(0, 0, 0, 0.6) !important;
+}

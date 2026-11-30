@@ -1,3 +1,5 @@
+// src/types.ts
+
 export interface Artwork {
   id: string;
   title: string;
@@ -5,6 +7,7 @@ export interface Artwork {
   comments?: string;
   photo?: { url: string };
   createdAt: string;
+  adventDay?: number; // 👈 追加：アドベントカレンダー用の日付（1〜24）
 }
 
 export interface ExhibitionEvent {
